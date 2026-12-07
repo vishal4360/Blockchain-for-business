@@ -113,6 +113,8 @@ return name;
 }
 ```
 OUTPUT
+<img width="1770" height="889" alt="Remix IDE with Updated Certificate Fields" src="https://github.com/user-attachments/assets/04e80c16-cdf9-4587-abd4-673181326901" />
+
 # Deploying Transaction in Remix
 7
 # Contract Creation Output in Command Prompt
